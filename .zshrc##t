@@ -14,6 +14,10 @@ export MANPAGER='sh -c "col -bx | bat -l man --style=plain --paging=always"'
 export HISTFILE="${XDG_STATE_HOME:-$HOME/.local/state}/zsh/history"
 mkdir -p -- "$(dirname "$HISTFILE")"
 
+{% if yadm.os == "Linux" %}
+export SSH_AUTH_SOCK="$HOME/.bitwarden-ssh-agent.sock"
+{% endif %}
+
 # --- macOS ---
 {% if yadm.os == "Darwin" %}
 if [[ -x /opt/homebrew/bin/brew ]]; then
@@ -109,8 +113,8 @@ adbal() { adb shell am start -a android.intent.action.VIEW -d "'$1'" }
 
 {% if yadm.os == "Linux" %}
 # Alias pbcopy and pbpaste to xsel
-alias pbcopy='xsel --clipboard --input'
-alias pbpaste='xsel --clipboard --output'
+alias pbcopy='wl-copy'
+alias pbpaste='wl-paste'
 {% endif %}
 
 # --- utility functions ---
