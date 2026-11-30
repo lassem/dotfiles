@@ -24,6 +24,7 @@ fi
 
 export HOMEBREW_EDITOR=nvim
 export HOMEBREW_CASK_OPTS="--no-quarantine"
+export CRIT_SHARE_URL=https://crit.magnussen.org
 {% endif %}
 
 # --- history ---
