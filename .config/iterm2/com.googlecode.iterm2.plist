@@ -694,10 +694,14 @@
 	<string>Default arrangement</string>
 	<key>Default Bookmark Guid</key>
 	<string>70F10688-2130-4BCA-B5B6-5C7D6E2B1DAD</string>
+	<key>Default Browser Profile Guid</key>
+	<string>70F10688-2130-4BCA-B5B6-5C7D6E2B1DAD</string>
 	<key>DisableFullscreenTransparency</key>
 	<true/>
 	<key>EnableAPIServer</key>
 	<true/>
+	<key>HTMLTabTitles</key>
+	<false/>
 	<key>HapticFeedbackForEsc</key>
 	<false/>
 	<key>HideActivityIndicator</key>
@@ -1033,7 +1037,7 @@
 			<key>Horizontal Spacing</key>
 			<real>1</real>
 			<key>Icon</key>
-			<integer>0</integer>
+			<integer>1</integer>
 			<key>Idle Code</key>
 			<integer>0</integer>
 			<key>Initial Text</key>
@@ -1443,6 +1447,8 @@
 			<true/>
 			<key>Use Bright Bold</key>
 			<true/>
+			<key>Use Custom Tab Title</key>
+			<false/>
 			<key>Use Italic Font</key>
 			<true/>
 			<key>Use Non-ASCII Font</key>
@@ -2165,6 +2171,29 @@
 			<key>Working Directory</key>
 			<string>~</string>
 		</dict>
+		<dict>
+			<key>Command</key>
+			<string>/bin/bash --login</string>
+			<key>Custom Command</key>
+			<string>Browser</string>
+			<key>Default Bookmark</key>
+			<string>No</string>
+			<key>Guid</key>
+			<string>B67F1B3C-58CC-445C-9B27-DABDD07BF33C</string>
+			<key>Jobs to Ignore</key>
+			<array>
+				<string>rlogin</string>
+				<string>ssh</string>
+				<string>slogin</string>
+				<string>telnet</string>
+			</array>
+			<key>Name</key>
+			<string>Web Browser</string>
+			<key>Prompt Before Closing 2</key>
+			<false/>
+			<key>Tags</key>
+			<array/>
+		</dict>
 	</array>
 	<key>OnlyWhenMoreTabs</key>
 	<false/>
@@ -2211,6 +2240,8 @@
 			<string>kNextWindowPointerAction</string>
 		</dict>
 	</dict>
+	<key>PreserveWindowSizeWhenTabBarVisibilityChanges</key>
+	<false/>
 	<key>Print In Black And White</key>
 	<true/>
 	<key>PromptOnQuit</key>
@@ -2218,6 +2249,8 @@
 	<key>SeparateStatusBarsPerPane</key>
 	<true/>
 	<key>ShowFullScreenTabBar</key>
+	<true/>
+	<key>ShowNewOutputIndicator</key>
 	<true/>
 	<key>ShowPaneTitles</key>
 	<false/>
@@ -2227,8 +2260,10 @@
 	<real>0.09822019114077668</real>
 	<key>StatusBarPosition</key>
 	<integer>1</integer>
+	<key>StretchTabsToFillBar</key>
+	<false/>
 	<key>TabStyleWithAutomaticOption</key>
-	<integer>4</integer>
+	<integer>5</integer>
 	<key>TerminalMargin</key>
 	<integer>10</integer>
 	<key>TerminalVMargin</key>
@@ -2406,33 +2441,40 @@
 	<key>Workgroups</key>
 	<data>
 	W3sidW5pcXVlSWRlbnRpZmllciI6ImJ1aWx0aW4uY2xhdWRlQ29kZSIsInNlc3Npb25z
-	IjpbeyJjb21tYW5kIjoiIiwidXJsU3RyaW5nIjoiIiwidW5pcXVlSWRlbnRpZmllciI6
-	ImJ1aWx0aW4uY2xhdWRlQ29kZS5tYWluIiwidG9vbGJhckl0ZW1zIjpbeyJraW5kIjoi
-	bW9kZVN3aXRjaGVyIn0seyJraW5kIjoiZ2l0U3RhdHVzIn0seyJraW5kIjoiYXV0b1Jl
-	cXVlc3RSZXZpZXdXaGVuSWRsZSJ9XSwibW9kZSI6InJlZ3VsYXIiLCJkaXNwbGF5TmFt
-	ZSI6IkNoYXQiLCJraW5kIjp7ImtpbmQiOiJyb290In0sInBlckZpbGVDb21tYW5kIjoi
-	In0seyJraW5kIjp7ImtpbmQiOiJwZWVyIn0sInVuaXF1ZUlkZW50aWZpZXIiOiJidWls
-	dGluLmNsYXVkZUNvZGUuZGlmZiIsInBlckZpbGVDb21tYW5kIjoiZ2l0IGRpZmZ0b29s
-	IC15IC14IHZpbWRpZmYgXFwoZ2l0QmFzZSkgLS0gXFwoZmlsZSkiLCJkaXNwbGF5TmFt
-	ZSI6IkRpZmYiLCJ1cmxTdHJpbmciOiIiLCJ0b29sYmFySXRlbXMiOlt7ImtpbmQiOiJt
-	b2RlU3dpdGNoZXIifSx7ImtpbmQiOiJjaGFuZ2VkRmlsZVNlbGVjdG9yIn0seyJraW5k
-	IjoiZ2l0QmFzZVNlbGVjdG9yIn0seyJraW5kIjoibmF2aWdhdGlvbiIsImJhY2tTaG9y
-	dGN1dCI6eyJzZXJpYWxpemVkIjoiMHhmNzAyLTB4MzQwMDAwLTB4N2IifSwiZm9yd2Fy
-	ZFNob3J0Y3V0Ijp7InNlcmlhbGl6ZWQiOiIweGY3MDMtMHgzNDAwMDAtMHg3YyJ9LCJy
-	ZWxvYWRTaG9ydGN1dCI6eyJzZXJpYWxpemVkIjoiMHg3Mi0weDEwMDAwMC0weGYifX1d
-	LCJwYXJlbnRJRCI6ImJ1aWx0aW4uY2xhdWRlQ29kZS5tYWluIiwiY29tbWFuZCI6Imdp
-	dCBkaWZmdG9vbCAteSAteCB2aW1kaWZmIFxcKGdpdEJhc2UpIiwibW9kZSI6ImRpZmYi
-	fSx7ImtpbmQiOnsia2luZCI6InBlZXIifSwidW5pcXVlSWRlbnRpZmllciI6ImJ1aWx0
-	aW4uY2xhdWRlQ29kZS5yZXZpZXciLCJwZXJGaWxlQ29tbWFuZCI6IiIsImRpc3BsYXlO
-	YW1lIjoiQ29kZSBSZXZpZXciLCJ1cmxTdHJpbmciOiIiLCJ0b29sYmFySXRlbXMiOlt7
-	ImtpbmQiOiJtb2RlU3dpdGNoZXIifSx7ImtpbmQiOiJyZWxvYWQiLCJzaG9ydGN1dCI6
-	eyJzZXJpYWxpemVkIjoiMHg3Mi0weDEwMDAwMC0weGYifX0seyJraW5kIjoiYXV0b1Nl
-	bmRDbGlwcGluZ3NXaGVuSWRsZSJ9XSwicGFyZW50SUQiOiJidWlsdGluLmNsYXVkZUNv
-	ZGUubWFpbiIsImNvbW1hbmQiOiJjbGF1ZGUgXFwoY29kZVJldmlld1Byb21wdCkgLS1h
-	cHBlbmQtc3lzdGVtLXByb21wdC1maWxlICdcXChjb2RlUmV2aWV3U3lzdGVtUHJvbXB0
-	RmlsZSknIC0tc2V0dGluZ3MgJ1xcKGl0ZXJtMi5hcHBCdW5kbGVQYXRoKVwvQ29udGVu
-	dHNcL1Jlc291cmNlc1wvY29kZS1yZXZpZXctc2V0dGluZ3MudHh0JyIsIm1vZGUiOiJj
-	b2RlUmV2aWV3In1dLCJuYW1lIjoiQ2xhdWRlIENvZGUifV0=
+	IjpbeyJraW5kIjp7ImtpbmQiOiJyb290In0sIm1vZGUiOiJyZWd1bGFyIiwicGVyRmls
+	ZUNvbW1hbmQiOiIiLCJjb21tYW5kIjoiIiwiZGlzcGxheU5hbWUiOiJDaGF0IiwidG9v
+	bGJhckl0ZW1zIjpbeyJraW5kIjoibW9kZVN3aXRjaGVyIn0seyJraW5kIjoiZ2l0U3Rh
+	dHVzIn0seyJraW5kIjoiYXV0b1JlcXVlc3RSZXZpZXdXaGVuSWRsZSJ9XSwidW5pcXVl
+	SWRlbnRpZmllciI6ImJ1aWx0aW4uY2xhdWRlQ29kZS5tYWluIiwidXJsU3RyaW5nIjoi
+	In0seyJraW5kIjp7ImtpbmQiOiJwZWVyIn0sIm1vZGUiOiJkaWZmIiwicGVyRmlsZUNv
+	bW1hbmQiOiJnaXQgZGlmZnRvb2wgLXkgLXggdmltZGlmZiBcXChnaXRCYXNlKSAtLSBc
+	XChmaWxlKSIsImNvbW1hbmQiOiJnaXQgZGlmZnRvb2wgLXkgLXggdmltZGlmZiBcXChn
+	aXRCYXNlKSIsImRpc3BsYXlOYW1lIjoiRGlmZiIsInRvb2xiYXJJdGVtcyI6W3sia2lu
+	ZCI6Im1vZGVTd2l0Y2hlciJ9LHsia2luZCI6ImNoYW5nZWRGaWxlU2VsZWN0b3IifSx7
+	ImtpbmQiOiJnaXRCYXNlU2VsZWN0b3IifSx7ImtpbmQiOiJuYXZpZ2F0aW9uIiwiZm9y
+	d2FyZFNob3J0Y3V0Ijp7InNlcmlhbGl6ZWQiOiIweGY3MDMtMHgzNDAwMDAtMHg3YyJ9
+	LCJiYWNrU2hvcnRjdXQiOnsic2VyaWFsaXplZCI6IjB4ZjcwMi0weDM0MDAwMC0weDdi
+	In0sInJlbG9hZFNob3J0Y3V0Ijp7InNlcmlhbGl6ZWQiOiIweDcyLTB4MTAwMDAwLTB4
+	ZiJ9fV0sInVuaXF1ZUlkZW50aWZpZXIiOiJidWlsdGluLmNsYXVkZUNvZGUuZGlmZiIs
+	InBhcmVudElEIjoiYnVpbHRpbi5jbGF1ZGVDb2RlLm1haW4iLCJ1cmxTdHJpbmciOiIi
+	fSx7ImtpbmQiOnsia2luZCI6InBlZXIifSwibW9kZSI6ImNvZGVSZXZpZXciLCJwZXJG
+	aWxlQ29tbWFuZCI6IiIsImNvbW1hbmQiOiJjbGF1ZGUgXFwoY29kZVJldmlld01vZGVs
+	RmxhZykgXFwoY29kZVJldmlld1Byb21wdCkgLS1hcHBlbmQtc3lzdGVtLXByb21wdC1m
+	aWxlICdcXChjb2RlUmV2aWV3U3lzdGVtUHJvbXB0RmlsZSknIC0tc2V0dGluZ3MgJ1xc
+	KGNvZGVSZXZpZXdTZXR0aW5nc0ZpbGUpJyIsImRpc3BsYXlOYW1lIjoiQ29kZSBSZXZp
+	ZXciLCJ0b29sYmFySXRlbXMiOlt7ImtpbmQiOiJtb2RlU3dpdGNoZXIifSx7InNob3J0
+	Y3V0Ijp7InNlcmlhbGl6ZWQiOiIweDcyLTB4MTAwMDAwLTB4ZiJ9LCJraW5kIjoicmVs
+	b2FkIn0seyJraW5kIjoiY29kZVJldmlld01vZGVsU2VsZWN0b3IifSx7ImtpbmQiOiJh
+	dXRvU2VuZENsaXBwaW5nc1doZW5JZGxlIn1dLCJ1bmlxdWVJZGVudGlmaWVyIjoiYnVp
+	bHRpbi5jbGF1ZGVDb2RlLnJldmlldyIsInBhcmVudElEIjoiYnVpbHRpbi5jbGF1ZGVD
+	b2RlLm1haW4iLCJ1cmxTdHJpbmciOiIifSx7ImtpbmQiOnsia2luZCI6InBlZXIifSwi
+	cHJvZmlsZUdVSUQiOiJCNjdGMUIzQy01OENDLTQ0NUMtOUIyNy1EQUJERDA3QkYzM0Mi
+	LCJwZXJGaWxlQ29tbWFuZCI6IiIsIm1vZGUiOiJyZWd1bGFyIiwiY29tbWFuZCI6IiIs
+	ImRpc3BsYXlOYW1lIjoiQnJvd3NlciIsInRvb2xiYXJJdGVtcyI6W3sia2luZCI6Im1v
+	ZGVTd2l0Y2hlciJ9XSwidW5pcXVlSWRlbnRpZmllciI6IjIxNTcyNzE1LUE2QzUtNDZG
+	Qi05MEJGLUUwODIwMUNERDI3OSIsInBhcmVudElEIjoiYnVpbHRpbi5jbGF1ZGVDb2Rl
+	Lm1haW4iLCJ1cmxTdHJpbmciOiJcXCh1c2VyLmJyb3dzZXJVUkwpIn1dLCJuYW1lIjoi
+	Q2xhdWRlIENvZGUifV0=
 	</data>
 	<key>findIgnoreCase_iTerm</key>
 	<true/>
