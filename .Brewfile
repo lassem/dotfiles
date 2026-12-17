@@ -5,6 +5,7 @@
 brew "git"
 brew "wget"
 brew "jq"
+brew "jid"
 brew "cloc"
 brew "bat"
 brew "fzf"
@@ -23,11 +24,14 @@ brew "mise"
 brew "yadm"
 
 # --- dev tools ---
+brew "apktool"
 brew "gradle"
 brew "kotlin"
+brew "tmux"
 
 # --- apps ---
 cask "iterm2"
+cask "ghostty"
 cask "visual-studio-code"
 cask "postman"
 cask "slack"

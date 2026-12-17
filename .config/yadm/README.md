@@ -11,6 +11,8 @@ Personal dotfiles managed by [yadm](https://yadm.io). Supports macOS and Arch Li
 - **bat** — configured as pager and `cat` replacement
 - **Brewfile** — macOS packages (`brew bundle --global`)
 - **iTerm2** — optional custom prefs stored in `~/.config/iterm2`
+- **Ghostty** — terminal config in `~/.config/ghostty/config`
+- **tmux** — `~/.tmux.conf`, started manually (`tmux new -A -s main`)
 
 ## New machine setup
 
