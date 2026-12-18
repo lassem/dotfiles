@@ -1,0 +1,69 @@
+{% if yadm.os == "Darwin" %}
+font-family = JetBrainsMono Nerd Font Mono
+font-size = 13
+adjust-cell-height = 1
+window-width = 120
+window-height = 50
+cursor-style-blink = true
+macos-option-as-alt = left
+scrollback-limit = 100000000
+confirm-close-surface = false
+
+# --- flat, borderless look ---
+theme = Catppuccin Mocha
+macos-titlebar-style = transparent
+window-padding-x = 14
+window-padding-y = 10
+background-opacity = 1
+background-blur = 0
+
+# --- clipboard / ssh ---
+clipboard-write = allow
+clipboard-read = ask
+copy-on-select = clipboard
+shell-integration-features = ssh-terminfo,ssh-env
+
+# --- splits ---
+unfocused-split-opacity = 0.65
+unfocused-split-fill = 191919 
+split-divider-color = f5c2e7
+{% endif %}
+{% if yadm.os == "Linux" %}
+# Dynamic theme colors
+config-file = ?"~/.local/state/omarchy/current/theme/ghostty.conf"
+
+# Font
+font-family = "CaskaydiaMono Nerd Font"
+font-style = Regular
+font-size = 9
+
+# Window
+window-padding-x = 14
+window-padding-y = 14
+confirm-close-surface=false
+resize-overlay = never
+
+# Cursor styling
+cursor-style = "block"
+cursor-style-blink = false
+shell-integration-features = no-cursor
+
+# Keyboard bindings
+keybind = f11=toggle_fullscreen
+keybind = shift+insert=paste_from_clipboard
+keybind = control+insert=copy_to_clipboard
+# Send Shift+Enter as CSI-u so TUIs can distinguish it from Enter.
+keybind = shift+enter=csi:13;2u
+# Legacy encoding sends Alt+Shift+Enter the same as Alt+Enter; send CSI-u so tmux can match M-S-Enter.
+keybind = alt+shift+enter=csi:13;4u
+keybind = super+control+shift+alt+arrow_down=resize_split:down,100
+keybind = super+control+shift+alt+arrow_up=resize_split:up,100
+keybind = super+control+shift+alt+arrow_left=resize_split:left,100
+keybind = super+control+shift+alt+arrow_right=resize_split:right,100
+
+# Slowdown mouse scrolling
+mouse-scroll-multiplier = 0.95
+
+# Fix general slowness on hyprland (https://github.com/ghostty-org/ghostty/discussions/3224)
+async-backend = epoll
+{% endif %}
