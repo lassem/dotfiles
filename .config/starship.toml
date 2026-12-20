@@ -11,6 +11,7 @@ format = "[ $symbol ]($style)"
 [os.symbols]
 Macos = ""
 Linux = ""
+Arch = ""
 
 [username]
 show_always = true
